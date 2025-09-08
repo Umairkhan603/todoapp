@@ -18,4 +18,4 @@ This app lets users manage tasks with an elegant UI and persistent storage.
 
 ## 📸 Preview
 
-![Preview](screenshot.png)
+![Preview](Screenshot.png)
