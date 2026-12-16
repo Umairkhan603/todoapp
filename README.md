@@ -1,21 +1,21 @@
-# 📝 Professional To-Do App
+# To-Do List
 
-A clean and modern **To-Do List Application** built using **HTML, CSS, and JavaScript**.  
-This app lets users manage tasks with an elegant UI and persistent storage.
+**Vanilla JavaScript · Web Storage**
 
----
+A browser task list with completion controls, deletion and local storage that keeps tasks between visits.
 
-## 🚀 Features
+![To-Do List preview](Screenshot.png)
 
-- ➕ Add new tasks  
-- ✅ Mark tasks as complete  
-- 🗑️ Delete tasks  
-- 💾 Tasks saved in **localStorage** (persist after refresh)  
-- 🎨 Glassmorphism-inspired UI design  
-- 📱 Fully responsive for mobile and desktop  
+[Layout](index.html) · [Task logic](script.js) · [Styling](style.css)
 
----
+## Local preview
 
-## 📸 Preview
+Run `python -m http.server 8000 --bind 127.0.0.1` from the repository root and open [localhost on port 8000](http://127.0.0.1:8000/).
 
-![Preview](Screenshot.png)
+## Check persistence
+
+1. Add two tasks and mark one complete.
+2. Reload the page at the same address to check the saved list.
+3. Delete a task and reload again to verify the change.
+
+Tasks live under the `tasks` key in browser storage. Clearing site data removes the saved list. Other browsers and devices have separate lists.
